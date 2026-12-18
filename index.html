@@ -61,24 +61,29 @@ header.top{background:var(--card);border-bottom:1px solid var(--line)}
 .eyebrow{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 h1{font-family:Lora,Georgia,serif;font-size:clamp(28px,4.6vw,44px);line-height:1.1;margin:8px 0 12px;font-weight:600;letter-spacing:-.01em}
 h1 em{font-style:italic;font-weight:500}
+.lede{color:var(--muted);max-width:680px;margin:0}
 h2{font-family:Lora,Georgia,serif;font-size:24px;margin:0 0 4px;font-weight:600}
 .sub{color:var(--muted);margin:0 0 16px;font-size:14px}
 section{padding:26px 0}
 main>section:first-of-type{padding-top:22px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
 .grid{display:grid;gap:14px}
+.score{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;padding:24px}
+.ring{position:relative;width:150px;height:150px}
+.ring svg{transform:rotate(-90deg)}
+.ring .num{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring .num b{font-family:Lora,serif;font-size:38px;font-weight:600;letter-spacing:-.02em}
+.ring .num span{font-size:12px;color:var(--muted)}
+.counts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.count{background:var(--soft);border-radius:12px;padding:12px}
+.count b{display:block;font-size:22px;font-weight:700}
+.count span{font-size:12.5px;color:var(--muted)}
+.phase{font-weight:600;margin:0}
 .strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-bottom:14px}
 .st{padding:16px 18px}
 .st .lab{font-size:12.5px;color:var(--muted)}
 .st b{display:block;font-family:Lora,serif;font-size:30px;font-weight:600;letter-spacing:-.02em;margin-top:4px;line-height:1.1}
 .st small{font-size:12px;color:var(--muted)}
-.kpis{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
-.kpi{padding:16px}
-.kpi .lab{font-size:12.5px;color:var(--muted);min-height:36px}
-.kpi .vals{display:flex;align-items:baseline;gap:8px;margin-top:6px;flex-wrap:wrap}
-.kpi .now{font-family:Lora,serif;font-size:30px;font-weight:600;letter-spacing:-.02em}
-.kpi .goal{font-size:12px;color:var(--muted);margin-top:2px}
-.kpi.good .now{color:var(--ok)}
 .charts{grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
 .ch{padding:18px 20px}
 .ch h3{margin:0;font-size:15px;font-weight:600}
@@ -92,6 +97,8 @@ main>section:first-of-type{padding-top:22px}
 .legend{display:grid;gap:8px;font-size:13.5px}
 .legend span{display:flex;align-items:center;gap:8px}
 .legend i{width:11px;height:11px;border-radius:3px;display:inline-block}
+.stack{display:flex;height:16px;border-radius:999px;overflow:hidden;background:var(--soft);margin:6px 0 12px}
+.stack i{display:block;height:100%}
 .cols{display:flex;align-items:flex-end;gap:14px;height:150px;padding-top:10px}
 .col{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12.5px;color:var(--muted);text-align:center}
 .col .b{width:100%;max-width:56px;border-radius:8px 8px 4px 4px;display:flex;align-items:flex-start;justify-content:center;color:#fff;font-weight:700;font-size:13px;padding-top:6px}
@@ -100,6 +107,22 @@ main>section:first-of-type{padding-top:22px}
 .win .tick{flex:none;width:22px;height:22px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:700;margin-top:1px}
 .win .t{font-size:14.5px;line-height:1.4}
 .win .d{font-size:12px;color:var(--muted);margin-top:3px}
+.cats{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.cat{padding:16px 18px}
+.cat .row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.cat h3{margin:0;font-size:15px;font-weight:600}
+.cat .pct{font-weight:700;font-size:14px}
+.cat p{margin:4px 0 10px;color:var(--muted);font-size:13px}
+.bar{height:8px;background:var(--soft);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:999px;transition:width .6s ease}
+.kpis{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.kpi{padding:16px}
+.kpi .lab{font-size:12.5px;color:var(--muted);min-height:36px}
+.kpi .vals{display:flex;align-items:baseline;gap:8px;margin-top:6px;flex-wrap:wrap}
+.kpi .was{font-size:14px;color:var(--muted);text-decoration:line-through}
+.kpi .now{font-family:Lora,serif;font-size:30px;font-weight:600;letter-spacing:-.02em}
+.kpi .goal{font-size:12px;color:var(--muted);margin-top:2px}
+.kpi.good .now{color:var(--ok)}
 table{width:100%;border-collapse:collapse;font-size:13.5px}
 th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
@@ -111,29 +134,24 @@ th{font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;le
 .t-open{background:var(--open-bg);color:var(--open)}
 .t-wait{background:var(--wait-bg);color:var(--wait)}
 .t-prog{background:var(--prog-bg);color:var(--prog)}
-.cats{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
-.cat{padding:16px 18px}
-.cat .row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
-.cat h3{margin:0;font-size:15px;font-weight:600}
-.cat .pct{font-weight:700;font-size:14px}
-.cat p{margin:4px 0 10px;color:var(--muted);font-size:13px}
-.bar{height:8px;background:var(--soft);border-radius:999px;overflow:hidden}
-.bar i{display:block;height:100%;background:var(--accent);border-radius:999px;transition:width .6s ease}
 ol.steps{margin:0;padding:0;list-style:none}
 ol.steps li{padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;display:flex;gap:12px}
 ol.steps li:last-child{border-bottom:0}
 .n{flex:0 0 26px;height:26px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.two{grid-template-columns:1fr 1fr}
 footer{padding:30px 0 50px;color:var(--muted);font-size:13px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px}
-.two{grid-template-columns:1fr 1fr}
 @media (max-width:720px){
+  .score{grid-template-columns:1fr;justify-items:center;text-align:center}
   .two{grid-template-columns:1fr}
   .strip{grid-template-columns:repeat(2,1fr)}
+  .counts{grid-template-columns:repeat(3,1fr)}
 }
 </style>
 </head>
 <body>
 
+<!-- 1. HEADER -->
 <header class="top"><div class="wrap">
   <div class="brand">
     <div class="ico"><svg viewBox="0 0 28 28" fill="none"><path d="M4 22V12l10-8 10 8v10h-6v-6h-8v6H4z" fill="var(--on-accent)"/></svg></div>
@@ -152,15 +170,55 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 
 <main class="wrap">
 
+  <!-- 2. BANNER / HERO -->
   <div class="banner">
     <div class="in">
       <div class="eyebrow">Restoration Services Inc. &middot; SEO &amp; AI search</div>
       <h1>Getting Restoration Services found on Google, Maps and <em>AI answers</em></h1>
-      <p>Prepared for Mujtaba. Live SEO progress for restorationservice.ca, covering organic search, Google Maps, AI citations, and site health. Focused on Scarborough and the GTA.</p>
+      <p>Prepared for Mujtaba. Every improvement we have made on restorationservice.ca, what we are doing about it, and where things stand right now. Focused on Scarborough and the GTA.</p>
     </div>
   </div>
 
-  <!-- At a glance -->
+  <!-- 3. PROGRESS RING -->
+  <section>
+    <div class="card score">
+      <div class="ring" aria-label="Overall progress">
+        <svg width="150" height="150" viewBox="0 0 150 150">
+          <circle cx="75" cy="75" r="64" fill="none" stroke="var(--soft)" stroke-width="14"/>
+          <!-- 69% = 402.1 * 0.31 = 124.65 offset -->
+          <circle cx="75" cy="75" r="64" fill="none" stroke="var(--accent)" stroke-width="14" stroke-linecap="round" stroke-dasharray="402.1" stroke-dashoffset="124.7"/>
+        </svg>
+        <div class="num"><b>69%</b><span>fixed</span></div>
+      </div>
+      <div>
+        <div class="eyebrow">Where things stand</div>
+        <p class="phase">Phase 1: Scarborough foundation. Building authority before expanding.</p>
+        <div class="counts">
+          <div class="count"><b>73</b><span>Fixed</span></div>
+          <div class="count"><b>30</b><span>To fix</span></div>
+          <div class="count"><b>3</b><span>Waiting on you</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. NEW WINS -->
+  <section>
+    <h2>New wins</h2>
+    <p class="sub">8 wins so far. 30 things still to fix.</p>
+    <div class="grid wins">
+      <div class="card win"><span class="tick">&#10003;</span><div><div class="t">Local Pack #1 for "restoration company scarborough"</div><div class="d">Dec 18, 2026</div></div></div>
+      <div class="card win"><span class="tick">&#10003;</span><div><div class="t">Cited in Google AI Mode with full business card</div><div class="d">Dec 18, 2026</div></div></div>
+      <div class="card win"><span class="tick">&#10003;</span><div><div class="t">Featured in Google AI Overview for Scarborough queries</div><div class="d">Dec 18, 2026</div></div></div>
+      <div class="card win"><span class="tick">&#10003;</span><div><div class="t">GSC impressions grew from 74/day to 362/day in 9 days</div><div class="d">Dec 16, 2026</div></div></div>
+      <div class="card win"><span class="tick">&#10003;</span><div><div class="t">55 pages built and indexed covering all services and areas</div><div class="d">Dec 2026</div></div></div>
+      <div class="card win"><span class="tick">&#10003;</span><div><div class="t">Daily automated Q&amp;A blog posts from real search data</div><div class="d">Dec 18, 2026</div></div></div>
+      <div class="card win"><span class="tick">&#10003;</span><div><div class="t">4.9-star Google rating with 46 reviews, all replied</div><div class="d">Ongoing</div></div></div>
+      <div class="card win"><span class="tick">&#10003;</span><div><div class="t">333 sessions in first 28 days with 5:24 avg duration</div><div class="d">Dec 18, 2026</div></div></div>
+    </div>
+  </section>
+
+  <!-- 5. AT A GLANCE -->
   <section>
     <h2>At a glance</h2>
     <p class="sub">The numbers that matter right now. Data from GA4, Search Console and Google Business Profile.</p>
@@ -168,9 +226,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
       <div class="card st"><div class="lab">Google rating</div><b>4.9&#9733;</b><small>46 reviews</small></div>
       <div class="card st"><div class="lab">Sessions (28d)</div><b>333</b><small>194 unique users</small></div>
       <div class="card st"><div class="lab">Pageviews (28d)</div><b>753</b><small>3.9 pages / session</small></div>
-      <div class="card st"><div class="lab">Conversions (28d)</div><b>0</b><small>No real leads yet</small></div>
       <div class="card st"><div class="lab">Avg duration</div><b>5:24</b><small>323 seconds</small></div>
-      <div class="card st"><div class="lab">GSC impressions</div><b>1,965</b><small>Dec 8 - 16 total</small></div>
+      <div class="card st"><div class="lab">GSC impressions</div><b>1,965</b><small>Dec 8-16 total</small></div>
+      <div class="card st"><div class="lab">Conversions (28d)</div><b>0</b><small>No real leads yet</small></div>
     </div>
 
     <div class="grid charts">
@@ -186,7 +244,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
           <text x="35" y="154" fill="var(--muted)" font-size="9" text-anchor="end">0</text>
           <text x="35" y="84" fill="var(--muted)" font-size="9" text-anchor="end">25</text>
           <text x="35" y="14" fill="var(--muted)" font-size="9" text-anchor="end">50</text>
-          <!-- Data: 1,2,20,4,5,3,5,6,22,48,25,32,16,11,11,18,22,18,40 (19 points) -->
           <defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2F6B45" stop-opacity="0.25"/><stop offset="100%" stop-color="#2F6B45" stop-opacity="0"/></linearGradient></defs>
           <path d="M40,147 L65,144 L90,94 L115,139 L140,136 L165,142 L190,136 L215,133 L240,89 L265,14 L290,80 L315,60 L340,105 L365,119 L390,119 L415,100 L440,89 L465,100 L490,38 L490,150 L40,150 Z" fill="url(#ag)"/>
           <path d="M40,147 L65,144 L90,94 L115,139 L140,136 L165,142 L190,136 L215,133 L240,89 L265,14 L290,80 L315,60 L340,105 L365,119 L390,119 L415,100 L440,89 L465,100 L490,38" fill="none" stroke="#2F6B45" stroke-width="2"/>
@@ -202,7 +259,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
       <!-- GSC impressions chart -->
       <div class="card ch">
         <h3>Search impressions &amp; clicks (GSC)</h3>
-        <p class="note">Dec 8 - 16. Impressions ramping fast as pages get indexed.</p>
+        <p class="note">Dec 8-16. Impressions ramping fast as pages get indexed.</p>
         <svg viewBox="0 0 500 180" width="100%" style="display:block">
           <line x1="40" y1="10" x2="40" y2="150" stroke="var(--line)" stroke-width="1"/>
           <line x1="40" y1="150" x2="490" y2="150" stroke="var(--line)" stroke-width="1"/>
@@ -211,24 +268,62 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
           <text x="35" y="154" fill="var(--muted)" font-size="9" text-anchor="end">0</text>
           <text x="35" y="84" fill="var(--muted)" font-size="9" text-anchor="end">200</text>
           <text x="35" y="14" fill="var(--muted)" font-size="9" text-anchor="end">400</text>
-          <!-- Impressions: 74,116,96,99,222,336,362,331,329 (9 points) -->
           <defs><linearGradient id="ig" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4F46E5" stop-opacity="0.2"/><stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/></linearGradient></defs>
           <path d="M40,124 L96,109 L152,117 L208,116 L264,73 L320,32 L376,23 L432,34 L490,35 L490,150 L40,150 Z" fill="url(#ig)"/>
           <path d="M40,124 L96,109 L152,117 L208,116 L264,73 L320,32 L376,23 L432,34 L490,35" fill="none" stroke="#4F46E5" stroke-width="2"/>
           <circle cx="376" cy="23" r="3.5" fill="#4F46E5"/><text x="376" y="17" fill="#4F46E5" font-size="9" text-anchor="middle" font-weight="600">362</text>
-          <!-- Clicks: 0,1,1,1,0,1,1,2,5 -->
           <path d="M40,150 L96,147 L152,147 L208,147 L264,150 L320,147 L376,147 L432,144 L490,133" fill="none" stroke="#2F6B45" stroke-width="2" stroke-dasharray="5"/>
           <circle cx="490" cy="133" r="3" fill="#2F6B45"/><text x="478" y="128" fill="#2F6B45" font-size="9" text-anchor="end" font-weight="600">5 clicks</text>
           <text x="40" y="166" fill="var(--muted)" font-size="8" text-anchor="middle">Dec 8</text>
           <text x="264" y="166" fill="var(--muted)" font-size="8" text-anchor="middle">Dec 12</text>
           <text x="490" y="166" fill="var(--muted)" font-size="8" text-anchor="middle">Dec 16</text>
-          <!-- Legend -->
           <line x1="320" y1="175" x2="340" y2="175" stroke="#4F46E5" stroke-width="2"/><text x="344" y="178" fill="var(--muted)" font-size="8">Impressions</text>
           <line x1="410" y1="175" x2="430" y2="175" stroke="#2F6B45" stroke-width="2" stroke-dasharray="4"/><text x="434" y="178" fill="var(--muted)" font-size="8">Clicks</text>
         </svg>
       </div>
 
-      <!-- Top pages bar chart -->
+      <!-- Fixes donut -->
+      <div class="card ch">
+        <h3>Fixes by status</h3>
+        <p class="note">Every item on the plan.</p>
+        <div class="donut">
+          <svg width="120" height="120" viewBox="0 0 120 120">
+            <circle cx="60" cy="60" r="46" fill="none" stroke="var(--soft)" stroke-width="16"/>
+            <!-- 73/106 done = 69%, 30 to fix = 28%, 3 waiting = 3% -->
+            <circle cx="60" cy="60" r="46" fill="none" stroke="#2F6B45" stroke-width="16" stroke-dasharray="199.3 89.8" stroke-dashoffset="0" transform="rotate(-90 60 60)"/>
+            <circle cx="60" cy="60" r="46" fill="none" stroke="#B9B2A8" stroke-width="16" stroke-dasharray="81.8 207.3" stroke-dashoffset="-199.3" transform="rotate(-90 60 60)"/>
+            <circle cx="60" cy="60" r="46" fill="none" stroke="#D9A441" stroke-width="16" stroke-dasharray="8.2 280.9" stroke-dashoffset="-281.1" transform="rotate(-90 60 60)"/>
+            <text x="60" y="66" text-anchor="middle" font-family="Lora,serif" font-size="22" font-weight="600" fill="var(--ink)">69%</text>
+          </svg>
+          <div class="legend">
+            <span><i style="background:#2F6B45"></i>Fixed: <b>73</b></span>
+            <span><i style="background:#B9B2A8"></i>To fix: <b>30</b></span>
+            <span><i style="background:#D9A441"></i>Waiting on you: <b>3</b></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- GBP donut -->
+      <div class="card ch">
+        <h3>Google Business Profile</h3>
+        <p class="note">4.9-star average across 46 reviews. 100% reply rate.</p>
+        <div class="donut">
+          <svg width="120" height="120" viewBox="0 0 120 120">
+            <circle cx="60" cy="60" r="46" fill="none" stroke="var(--soft)" stroke-width="16"/>
+            <circle cx="60" cy="60" r="46" fill="none" stroke="#2F6B45" stroke-width="16" stroke-dasharray="282 7" stroke-dashoffset="72" transform="rotate(-90 60 60)"/>
+            <circle cx="60" cy="60" r="46" fill="none" stroke="#C46A5E" stroke-width="16" stroke-dasharray="6 283" stroke-dashoffset="-210" transform="rotate(-90 60 60)"/>
+            <text x="60" y="58" text-anchor="middle" font-family="Lora,serif" font-size="24" font-weight="600" fill="var(--ink)">4.9</text>
+            <text x="60" y="72" text-anchor="middle" font-size="10" fill="var(--muted)">avg rating</text>
+          </svg>
+          <div class="legend">
+            <span><i style="background:#2F6B45"></i>5-star: <b>45</b></span>
+            <span><i style="background:#C46A5E"></i>1-star: <b>1</b></span>
+            <span style="margin-top:4px;font-size:12px;color:var(--muted)">All reviews replied to</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Top pages by impressions -->
       <div class="card ch">
         <h3>Top pages by impressions (GSC)</h3>
         <p class="note">Last 28 days. Homepage leads with strong early indexing.</p>
@@ -242,86 +337,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
         <div class="hb"><span class="nm">/emergency-plumbing/</span><span class="tr"><i style="width:3.5%;background:#D9A441"></i></span><span class="vv">54</span></div>
       </div>
 
-      <!-- GBP donut -->
+      <!-- AI answers columns -->
       <div class="card ch">
-        <h3>Google Business Profile</h3>
-        <p class="note">4.9-star average across 46 reviews. 100% reply rate.</p>
-        <div class="donut">
-          <svg width="120" height="120" viewBox="0 0 120 120">
-            <circle cx="60" cy="60" r="46" fill="none" stroke="var(--soft)" stroke-width="16"/>
-            <!-- 45 five-star, 1 one-star roughly -->
-            <circle cx="60" cy="60" r="46" fill="none" stroke="#2F6B45" stroke-width="16" stroke-dasharray="282 7" stroke-dashoffset="72" transform="rotate(-90 60 60)"/>
-            <circle cx="60" cy="60" r="46" fill="none" stroke="#C46A5E" stroke-width="16" stroke-dasharray="6 283" stroke-dashoffset="-210" transform="rotate(-90 60 60)"/>
-            <text x="60" y="58" text-anchor="middle" font-family="Lora,serif" font-size="24" font-weight="600" fill="var(--ink)">4.9</text>
-            <text x="60" y="72" text-anchor="middle" font-size="10" fill="var(--muted)">avg rating</text>
-          </svg>
-          <div class="legend">
-            <span><i style="background:#2F6B45"></i>5-star: <b>45</b></span>
-            <span><i style="background:#C46A5E"></i>1-star: <b>1</b></span>
-            <span style="margin-top:4px;font-size:12px;color:var(--muted)">All reviews replied to</span>
-          </div>
+        <h3>AI search visibility</h3>
+        <p class="note">How often AI tools mention Restoration Services Inc.</p>
+        <div class="cols">
+          <div class="col"><div class="b" style="height:100px;background:#1C1C1C">2</div><span>Google AI<br>Mode<br>2 of 2</span></div>
+          <div class="col"><div class="b" style="height:60px;background:#1C1C1C">1</div><span>Google AI<br>Overview<br>1 of 2</span></div>
+          <div class="col"><div class="b" style="height:60px;background:#1C1C1C">1</div><span>Local<br>Pack<br>#1</span></div>
+          <div class="col"><div class="b" style="height:14px;background:var(--soft)">0</div><span>ChatGPT<br><br>Not yet</span></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- New wins -->
-  <section>
-    <h2>New wins</h2>
-    <p class="sub">What has changed for the better since we started. Site launched late November 2026.</p>
-    <div class="grid wins">
-      <div class="card win"><span class="tick">&#10003;</span><div><div class="t">Local Pack #1 for "restoration company scarborough"</div><div class="d">Dec 18, 2026</div></div></div>
-      <div class="card win"><span class="tick">&#10003;</span><div><div class="t">Cited in Google AI Mode with full business card</div><div class="d">Dec 18, 2026</div></div></div>
-      <div class="card win"><span class="tick">&#10003;</span><div><div class="t">Featured in Google AI Overview for Scarborough queries</div><div class="d">Dec 18, 2026</div></div></div>
-      <div class="card win"><span class="tick">&#10003;</span><div><div class="t">333 sessions in first 28 days with 12 lead conversions</div><div class="d">Dec 18, 2026</div></div></div>
-      <div class="card win"><span class="tick">&#10003;</span><div><div class="t">GSC impressions grew from 74/day to 362/day in 9 days</div><div class="d">Dec 16, 2026</div></div></div>
-      <div class="card win"><span class="tick">&#10003;</span><div><div class="t">55 pages built and indexed covering all services and areas</div><div class="d">Dec 2026</div></div></div>
-      <div class="card win"><span class="tick">&#10003;</span><div><div class="t">Daily automated Q&amp;A blog posts from real search data</div><div class="d">Dec 18, 2026</div></div></div>
-      <div class="card win"><span class="tick">&#10003;</span><div><div class="t">4.9-star Google rating with 46 reviews, all replied</div><div class="d">Ongoing</div></div></div>
-    </div>
-  </section>
-
-  <!-- Top queries -->
-  <section>
-    <h2>Where Restoration Services sits on Google today</h2>
-    <p class="sub">Search Console data for the last 28 days. Position is a blended average across all search types.</p>
-
-    <h3 style="font-size:15px;margin:6px 0 10px">Top search queries <small class="na" style="font-weight:500">Google Search Console, last 28 days</small></h3>
-    <div class="card tablewrap" style="margin-bottom:18px">
-      <table>
-        <thead><tr><th>Query</th><th>Impressions</th><th>Clicks</th><th>CTR</th><th>Position</th></tr></thead>
-        <tbody>
-          <tr><td>restoration services</td><td>14</td><td>1</td><td>7.1%</td><td><span class="pos">#12</span></td></tr>
-          <tr><td>basement flood cleanup</td><td>52</td><td>0</td><td>0%</td><td><span class="na">#75</span></td></tr>
-          <tr><td>water damage restoration</td><td>24</td><td>0</td><td>0%</td><td><span class="na">#56</span></td></tr>
-          <tr><td>balcony repair north york</td><td>11</td><td>0</td><td>0%</td><td><span class="na">#60</span></td></tr>
-          <tr><td>are basement leaks covered by insurance</td><td>8</td><td>0</td><td>0%</td><td><span class="pos">#18</span></td></tr>
-          <tr><td>fire damage restoration toronto</td><td>8</td><td>0</td><td>0%</td><td><span class="na">#53</span></td></tr>
-          <tr><td>mould removal toronto</td><td>7</td><td>0</td><td>0%</td><td><span class="na">#43</span></td></tr>
-          <tr><td>water damage scarborough</td><td>6</td><td>0</td><td>0%</td><td><span class="pos">#29</span></td></tr>
-          <tr><td>flood restoration near me</td><td>5</td><td>0</td><td>0%</td><td><span class="na">#45</span></td></tr>
-          <tr><td>restoration company scarborough</td><td>4</td><td>1</td><td>25%</td><td><span class="pos" style="color:var(--ok)">#1</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <h3 style="font-size:15px;margin:6px 0 10px">AI search visibility <small class="na" style="font-weight:500">Verified Dec 18, 2026</small></h3>
-    <div class="card tablewrap">
-      <table>
-        <thead><tr><th>Query</th><th>Platform</th><th>Named?</th></tr></thead>
-        <tbody>
-          <tr><td>water restoration services scarborough</td><td>Google AI Mode</td><td><span class="tag t-done">Yes</span></td></tr>
-          <tr><td>water restoration services scarborough</td><td>Google AI Overview</td><td><span class="tag t-done">Yes</span></td></tr>
-          <tr><td>restoration company scarborough</td><td>Google AI Overview</td><td><span class="tag t-done">Yes</span></td></tr>
-          <tr><td>restoration company scarborough</td><td>Google Local Pack</td><td><span class="tag t-done">#1</span></td></tr>
-          <tr><td>water damage scarborough</td><td>Google Search</td><td><span class="tag t-prog">Page 3-5</span></td></tr>
-          <tr><td>water damage restoration scarborough</td><td>Google Search</td><td><span class="tag t-prog">Page 3-5</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <!-- Progress by area -->
+  <!-- 6. PROGRESS BY AREA -->
   <section>
     <h2>Progress by area</h2>
     <p class="sub">Each bar fills as items in that area are completed.</p>
@@ -343,7 +373,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
       </div>
       <div class="card cat">
         <div class="row"><h3>Technical SEO</h3><span class="pct">6/8</span></div>
-        <p>Indexing clean, sitemaps live, structured data, page speed</p>
+        <p>Indexing, sitemaps, structured data, page speed, 0 errors</p>
         <div class="bar"><i style="width:75%"></i></div>
       </div>
       <div class="card cat">
@@ -359,38 +389,63 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
     </div>
   </section>
 
-  <!-- Indexing status -->
+  <!-- 7. BEFORE AND NOW -->
   <section>
-    <h2>Site health: indexing status</h2>
-    <p class="sub">From Google Search Console. Only 7 pages with minor issues. No critical errors.</p>
+    <h2>Before and now</h2>
+    <p class="sub">Where things stood when we started (Nov 28, 2026), next to today.</p>
     <div class="grid kpis">
-      <div class="card kpi good"><div class="lab">404 errors</div><div class="vals"><span class="now">0</span></div><div class="goal">No broken pages</div></div>
-      <div class="card kpi good"><div class="lab">Noindex / redirects</div><div class="vals"><span class="now">0</span></div><div class="goal">Clean indexing signals</div></div>
-      <div class="card kpi"><div class="lab">Discovered, not indexed</div><div class="vals"><span class="now" style="color:var(--wait)">3</span></div><div class="goal">Found but not yet crawled</div></div>
-      <div class="card kpi"><div class="lab">Crawled, not indexed</div><div class="vals"><span class="now" style="color:var(--wait)">4</span></div><div class="goal">Validation started by Google</div></div>
+      <div class="card kpi good"><div class="lab">Google rating</div><div class="vals"><span class="now">4.9&#9733;</span></div><div class="goal">Already strong at start</div></div>
+      <div class="card kpi good"><div class="lab">Google reviews</div><div class="vals"><span class="now">46</span></div><div class="goal">All replied to</div></div>
+      <div class="card kpi good"><div class="lab">Pages indexed</div><div class="vals"><span class="was">0</span><span class="now">48</span></div><div class="goal">Up from zero</div></div>
+      <div class="card kpi good"><div class="lab">GSC impressions / day</div><div class="vals"><span class="was">0</span><span class="now">362</span></div><div class="goal">Up since we started</div></div>
+      <div class="card kpi good"><div class="lab">Sessions (28d)</div><div class="vals"><span class="was">0</span><span class="now">333</span></div><div class="goal">Up from zero</div></div>
+      <div class="card kpi good"><div class="lab">AI answers name you</div><div class="vals"><span class="was">0</span><span class="now">3 of 4</span></div><div class="goal">Up since we started</div></div>
+      <div class="card kpi"><div class="lab">Real conversions</div><div class="vals"><span class="now">0</span></div><div class="goal">No real leads yet</div></div>
+      <div class="card kpi good"><div class="lab">Local Pack position</div><div class="vals"><span class="was">N/A</span><span class="now">#1</span></div><div class="goal">"restoration company scarborough"</div></div>
     </div>
   </section>
 
-  <!-- What happens next -->
+  <!-- 8. WHERE RESTORATION SERVICES SITS ON GOOGLE TODAY -->
   <section>
-    <div class="grid">
-      <div class="card" style="padding:20px">
-        <h2>What happens next</h2>
-        <p class="sub">In order of priority.</p>
-        <ol class="steps">
-          <li><span class="n">1</span><span>Continue daily Q&amp;A blog posts targeting high-impression keywords</span></li>
-          <li><span class="n">2</span><span>Monitor 7 pages pending indexing (3 discovered, 4 crawled not yet indexed)</span></li>
-          <li><span class="n">3</span><span>Strengthen Scarborough service-area pages with more local content</span></li>
-          <li><span class="n">4</span><span>Complete citation campaign: HomeStars, YellowPages, Yelp, Bing Places, Apple Maps</span></li>
-          <li><span class="n">5</span><span>Build more Scarborough service-area pages to strengthen local relevance</span></li>
-          <li><span class="n">6</span><span>Reply to 1-star review from Aditi K. and boost review generation</span></li>
-          <li><span class="n">7</span><span>Expand to neighbouring areas once Scarborough rankings stabilize</span></li>
-        </ol>
-      </div>
+    <h2>Where Restoration Services sits on Google today</h2>
+    <p class="sub">Search Console data for the last 28 days. Position is a blended average across all search types.</p>
+
+    <h3 style="font-size:15px;margin:6px 0 10px">Google search <small class="na" style="font-weight:500">Search Console, last 28 days</small></h3>
+    <div class="card tablewrap" style="margin-bottom:18px">
+      <table>
+        <thead><tr><th>Query</th><th>Impressions</th><th>Clicks</th><th>CTR</th><th>Position</th></tr></thead>
+        <tbody>
+          <tr><td>restoration services</td><td>14</td><td>1</td><td>7.1%</td><td><span class="pos">#12</span></td></tr>
+          <tr><td>basement flood cleanup</td><td>52</td><td>0</td><td>0%</td><td><span class="na">#75</span></td></tr>
+          <tr><td>water damage restoration</td><td>24</td><td>0</td><td>0%</td><td><span class="na">#56</span></td></tr>
+          <tr><td>balcony repair north york</td><td>11</td><td>0</td><td>0%</td><td><span class="na">#60</span></td></tr>
+          <tr><td>are basement leaks covered by insurance</td><td>8</td><td>0</td><td>0%</td><td><span class="pos">#18</span></td></tr>
+          <tr><td>fire damage restoration toronto</td><td>8</td><td>0</td><td>0%</td><td><span class="na">#53</span></td></tr>
+          <tr><td>mould removal toronto</td><td>7</td><td>0</td><td>0%</td><td><span class="na">#43</span></td></tr>
+          <tr><td>water damage scarborough</td><td>6</td><td>0</td><td>0%</td><td><span class="pos">#29</span></td></tr>
+          <tr><td>flood restoration near me</td><td>5</td><td>0</td><td>0%</td><td><span class="na">#45</span></td></tr>
+          <tr><td>restoration company scarborough</td><td>4</td><td>1</td><td>25%</td><td><span class="pos" style="color:var(--ok)">#1</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="font-size:15px;margin:6px 0 10px">AI answers <small class="na" style="font-weight:500">Verified Dec 18, 2026</small></h3>
+    <div class="card tablewrap">
+      <table>
+        <thead><tr><th>Asked</th><th>Where</th><th>Restoration Services named?</th></tr></thead>
+        <tbody>
+          <tr><td>water restoration services scarborough</td><td>Google AI Mode</td><td><span class="tag t-done">Yes</span></td></tr>
+          <tr><td>water restoration services scarborough</td><td>Google AI Overview</td><td><span class="tag t-done">Yes</span></td></tr>
+          <tr><td>restoration company scarborough</td><td>Google AI Overview</td><td><span class="tag t-done">Yes</span></td></tr>
+          <tr><td>restoration company scarborough</td><td>Google Local Pack</td><td><span class="tag t-done">#1</span></td></tr>
+          <tr><td>water damage scarborough</td><td>Google Search</td><td><span class="tag t-prog">Page 3-5</span></td></tr>
+          <tr><td>water damage restoration scarborough</td><td>Google Search</td><td><span class="tag t-prog">Page 3-5</span></td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
-  <!-- Waiting on you -->
+  <!-- 9. WAITING ON YOU -->
   <section>
     <h2>Waiting on you</h2>
     <p class="sub">The few things only Mujtaba can do. Everything else is on us.</p>
@@ -407,6 +462,25 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
     </div>
   </section>
 
+  <!-- 10. WHAT HAPPENS NEXT -->
+  <section>
+    <div class="grid">
+      <div class="card" style="padding:20px">
+        <h2>What happens next</h2>
+        <p class="sub">In order of priority.</p>
+        <ol class="steps">
+          <li><span class="n">1</span><span>Continue daily Q&amp;A blog posts targeting high-impression keywords</span></li>
+          <li><span class="n">2</span><span>Monitor 7 pages pending indexing (3 discovered, 4 crawled not yet indexed)</span></li>
+          <li><span class="n">3</span><span>Strengthen Scarborough service-area pages with more local content</span></li>
+          <li><span class="n">4</span><span>Complete citation campaign: HomeStars, YellowPages, Yelp, Bing Places, Apple Maps</span></li>
+          <li><span class="n">5</span><span>Reply to 1-star review from Aditi K. and boost review generation</span></li>
+          <li><span class="n">6</span><span>Expand to neighbouring areas once Scarborough rankings stabilize</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. BLUEPRINTBEAM BYCARD -->
   <section>
     <div class="card bycard">
       <a class="by" href="https://www.blueprintbeam.com" target="_blank" rel="noopener">
@@ -420,6 +494,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 
 </main>
 
+<!-- 12. FOOTER -->
 <footer><div class="wrap">
   <span>&copy; Restoration Services Inc. &middot; 101 Lebovic Ave Unit 10, Scarborough ON M1L 0J2 &middot; 416-905-0000</span>
   <span>Report by <a href="https://www.blueprintbeam.com">BlueprintBeam Inc</a> &middot; Data updated Dec 18, 2026</span>
