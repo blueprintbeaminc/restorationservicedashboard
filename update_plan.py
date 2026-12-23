@@ -4,6 +4,12 @@ import json,re,html,collections
 T=json.load(open('plan.json'));h=open('index.html').read()
 assert all(t['status'] in('done','todo','client') for t in T)
 assert len({t['task'] for t in T})==len(T),'duplicate task'
+# Finished work is permanent: stop if any task from the last commit is missing. Counts inside a name may change.
+import subprocess,re as _r
+old=json.loads(subprocess.run(['git','show','HEAD:plan.json'],capture_output=True,text=True,check=True).stdout)
+key=lambda s:_r.sub(r'\d+','#',s)
+missing={key(t['task']) for t in old}-{key(t['task']) for t in T}
+assert not missing,f'These earlier tasks were removed, put them back: {missing}'
 n=collections.Counter(t['status'] for t in T);D,O,W=n['done'],n['todo'],n['client'];N=len(T);pct=round(100*D/N)
 def put(name,new):
     global h
