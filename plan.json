@@ -77,7 +77,7 @@
  {
   "area": "Pages and content",
   "task": "Review price ranges in 17 blog posts",
-  "status": "todo"
+  "status": "done"
  },
  {
   "area": "Pages and content",
@@ -142,12 +142,12 @@
  {
   "area": "On-page SEO",
   "task": "Shorten 15 page titles that are too long for Google",
-  "status": "todo"
+  "status": "done"
  },
  {
   "area": "On-page SEO",
   "task": "Shorten 35 meta descriptions that are too long for Google",
-  "status": "todo"
+  "status": "done"
  },
  {
   "area": "Google Business Profile",
@@ -167,7 +167,7 @@
  {
   "area": "Google Business Profile",
   "task": "Review categories, services and business description",
-  "status": "todo"
+  "status": "done"
  },
  {
   "area": "Google Business Profile",
@@ -206,13 +206,13 @@
  },
  {
   "area": "Technical SEO",
-  "task": "Get the 7 pages Google has not indexed yet into search",
+  "task": "Get the 11 pages Google has not indexed yet into search",
   "status": "todo"
  },
  {
   "area": "Technical SEO",
   "task": "Separate test submissions from real leads in Analytics",
-  "status": "todo"
+  "status": "done"
  },
  {
   "area": "Citations and links",
@@ -292,7 +292,7 @@
  {
   "area": "AI search",
   "task": "Add an AI guide file (llms.txt) to the website",
-  "status": "todo"
+  "status": "done"
  },
  {
   "area": "Pages and content",
@@ -553,5 +553,35 @@
   "area": "Technical SEO",
   "task": "Fix bold text showing as code in blog posts",
   "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Correct the City of Toronto flood subsidy amounts and rules",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Correct the Small Claims Court limit in the claim denial guide",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Add sources for insurance amounts in 7 blog posts",
+  "status": "todo"
+ },
+ {
+  "area": "Technical SEO",
+  "task": "Stop each website form being counted twice in Analytics",
+  "status": "done"
+ },
+ {
+  "area": "Technical SEO",
+  "task": "Resubmit the sitemap to Google",
+  "status": "done"
+ },
+ {
+  "area": "Technical SEO",
+  "task": "Confirm if the 2 website forms sent from Toronto on Dec 22 at 9:01 AM were real customers",
+  "status": "client"
  }
 ]
