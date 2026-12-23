@@ -1,11 +1,6 @@
 [
  {
   "area": "Pages and content",
-  "task": "Publish 12 main service pages",
-  "status": "done"
- },
- {
-  "area": "Pages and content",
   "task": "Redesign the Scarborough service area page",
   "status": "done"
  },
@@ -298,5 +293,265 @@
   "area": "AI search",
   "task": "Add an AI guide file (llms.txt) to the website",
   "status": "todo"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish service page: Basement Waterproofing",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish service page: Burst Pipe Repair",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish service page: Commercial Restoration",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish service page: Emergency Plumber",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish service page: Fire & Smoke Damage",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish service page: Flooded Basement Cleanup",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish service page: Insurance Claim Help",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish service page: Mould Removal",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish service page: Sewage Backup Cleanup",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish service page: Structural Drying",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish service page: Water Damage Restoration",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish service page: Water Leak Detection",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish area page: Ajax",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish area page: Aurora",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish area page: Brampton",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish area page: Burlington",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish area page: Downtown Toronto",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish area page: East York",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish area page: Etobicoke",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish area page: Markham",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish area page: Mississauga",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish area page: Newmarket",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish area page: North York",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish area page: Oakville",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish area page: Oshawa",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish area page: Pickering",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish area page: Richmond Hill",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish area page: Vaughan",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish area page: Whitby",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish area page: York",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish 18 blog posts",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Redesign the homepage",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Build the blog section",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Add an interactive service area map",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Add a contact form and directions map to area pages",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Add neighbourhood photos to the Scarborough page",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Improve the design of the Scarborough service pages",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Add real customer reviews to the website",
+  "status": "done"
+ },
+ {
+  "area": "On-page SEO",
+  "task": "Optimize keywords on all main pages",
+  "status": "done"
+ },
+ {
+  "area": "On-page SEO",
+  "task": "Expand questions and answers on main pages",
+  "status": "done"
+ },
+ {
+  "area": "On-page SEO",
+  "task": "Add local business details to structured data",
+  "status": "done"
+ },
+ {
+  "area": "On-page SEO",
+  "task": "Add step by step structured data",
+  "status": "done"
+ },
+ {
+  "area": "On-page SEO",
+  "task": "Add links between related service pages",
+  "status": "done"
+ },
+ {
+  "area": "On-page SEO",
+  "task": "Link every area page from other pages",
+  "status": "done"
+ },
+ {
+  "area": "On-page SEO",
+  "task": "Add Scarborough neighbourhood details to structured data",
+  "status": "done"
+ },
+ {
+  "area": "Google Business Profile",
+  "task": "Reply to the 1-star review",
+  "status": "done"
+ },
+ {
+  "area": "Google Business Profile",
+  "task": "Add real photos to Google posts",
+  "status": "done"
+ },
+ {
+  "area": "Technical SEO",
+  "task": "Move the website to Vercel hosting",
+  "status": "done"
+ },
+ {
+  "area": "Technical SEO",
+  "task": "Send website leads to the office by email",
+  "status": "done"
+ },
+ {
+  "area": "Technical SEO",
+  "task": "Copy website leads to a Google Sheet",
+  "status": "done"
+ },
+ {
+  "area": "Technical SEO",
+  "task": "Fix the header layout on normal screen sizes",
+  "status": "done"
+ },
+ {
+  "area": "Technical SEO",
+  "task": "Fix bold text showing as code in blog posts",
+  "status": "done"
  }
 ]
