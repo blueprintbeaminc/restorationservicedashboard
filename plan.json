@@ -1,0 +1,302 @@
+[
+ {
+  "area": "Pages and content",
+  "task": "Publish 12 main service pages",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Redesign the Scarborough service area page",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish Scarborough page: water damage restoration",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish Scarborough page: flooded basement cleanup",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish Scarborough page: emergency plumber",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish Scarborough page: fire damage restoration",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish Scarborough page: sewage cleanup",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish Scarborough page: mould removal",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish Scarborough page: basement waterproofing",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish Scarborough page: burst pipe repair",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish Scarborough page: water leak detection",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish Scarborough page: commercial restoration",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Publish Scarborough page: structural drying",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Set up daily question and answer blog posts",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Match every website review to the original Google review",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Hide unconfirmed prices on service, Scarborough and home pages",
+  "status": "done"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Review price ranges in 17 blog posts",
+  "status": "todo"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Use one arrival time across all pages once confirmed",
+  "status": "todo"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Send real price ranges for each service",
+  "status": "client"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Confirm the usual arrival time in Scarborough",
+  "status": "client"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Confirm the job details in older photo captions",
+  "status": "client"
+ },
+ {
+  "area": "Pages and content",
+  "task": "Confirm if sump pump installation, asbestos removal and storm damage are offered",
+  "status": "client"
+ },
+ {
+  "area": "On-page SEO",
+  "task": "Unique title on every page",
+  "status": "done"
+ },
+ {
+  "area": "On-page SEO",
+  "task": "One main heading on every page",
+  "status": "done"
+ },
+ {
+  "area": "On-page SEO",
+  "task": "Canonical tag on every page",
+  "status": "done"
+ },
+ {
+  "area": "On-page SEO",
+  "task": "Image descriptions on every page",
+  "status": "done"
+ },
+ {
+  "area": "On-page SEO",
+  "task": "Structured data on all service, area and blog pages",
+  "status": "done"
+ },
+ {
+  "area": "On-page SEO",
+  "task": "Add secondary keywords to 4 Scarborough pages",
+  "status": "done"
+ },
+ {
+  "area": "On-page SEO",
+  "task": "Link Scarborough service cards to their own pages",
+  "status": "done"
+ },
+ {
+  "area": "On-page SEO",
+  "task": "Shorten 15 page titles that are too long for Google",
+  "status": "todo"
+ },
+ {
+  "area": "On-page SEO",
+  "task": "Shorten 35 meta descriptions that are too long for Google",
+  "status": "todo"
+ },
+ {
+  "area": "Google Business Profile",
+  "task": "Reply to every review",
+  "status": "done"
+ },
+ {
+  "area": "Google Business Profile",
+  "task": "Set up a morning post every day",
+  "status": "done"
+ },
+ {
+  "area": "Google Business Profile",
+  "task": "Set up an evening post every day",
+  "status": "done"
+ },
+ {
+  "area": "Google Business Profile",
+  "task": "Review categories, services and business description",
+  "status": "todo"
+ },
+ {
+  "area": "Google Business Profile",
+  "task": "Send project photos and a cover photo of the front of the office",
+  "status": "client"
+ },
+ {
+  "area": "Google Business Profile",
+  "task": "Ask customers to leave Google reviews",
+  "status": "client"
+ },
+ {
+  "area": "Technical SEO",
+  "task": "Verify the site in Search Console",
+  "status": "done"
+ },
+ {
+  "area": "Technical SEO",
+  "task": "Publish the sitemap",
+  "status": "done"
+ },
+ {
+  "area": "Technical SEO",
+  "task": "Track leads and phone clicks in Analytics",
+  "status": "done"
+ },
+ {
+  "area": "Technical SEO",
+  "task": "Install visitor behaviour tracking (Clarity)",
+  "status": "done"
+ },
+ {
+  "area": "Technical SEO",
+  "task": "Request indexing for the 4 newest Scarborough pages",
+  "status": "todo"
+ },
+ {
+  "area": "Technical SEO",
+  "task": "Get the 7 pages Google has not indexed yet into search",
+  "status": "todo"
+ },
+ {
+  "area": "Technical SEO",
+  "task": "Separate test submissions from real leads in Analytics",
+  "status": "todo"
+ },
+ {
+  "area": "Citations and links",
+  "task": "Provide a business email address for directory listings",
+  "status": "client"
+ },
+ {
+  "area": "Citations and links",
+  "task": "Add social profiles to the website",
+  "status": "done"
+ },
+ {
+  "area": "Citations and links",
+  "task": "BBB listing",
+  "status": "todo"
+ },
+ {
+  "area": "Citations and links",
+  "task": "HomeStars listing",
+  "status": "todo"
+ },
+ {
+  "area": "Citations and links",
+  "task": "YellowPages listing",
+  "status": "todo"
+ },
+ {
+  "area": "Citations and links",
+  "task": "Yelp listing",
+  "status": "todo"
+ },
+ {
+  "area": "Citations and links",
+  "task": "Canada411 listing",
+  "status": "todo"
+ },
+ {
+  "area": "Citations and links",
+  "task": "Houzz listing",
+  "status": "todo"
+ },
+ {
+  "area": "Citations and links",
+  "task": "IICRC listing",
+  "status": "todo"
+ },
+ {
+  "area": "Citations and links",
+  "task": "Bing Places listing",
+  "status": "todo"
+ },
+ {
+  "area": "Citations and links",
+  "task": "Apple Maps listing",
+  "status": "todo"
+ },
+ {
+  "area": "Citations and links",
+  "task": "Nextdoor listing",
+  "status": "todo"
+ },
+ {
+  "area": "AI search",
+  "task": "Add question and answer sections to service pages",
+  "status": "done"
+ },
+ {
+  "area": "AI search",
+  "task": "Start every blog post with a quick answer",
+  "status": "done"
+ },
+ {
+  "area": "AI search",
+  "task": "Get named in ChatGPT answers",
+  "status": "todo"
+ },
+ {
+  "area": "AI search",
+  "task": "Add an AI guide file (llms.txt) to the website",
+  "status": "todo"
+ }
+]
