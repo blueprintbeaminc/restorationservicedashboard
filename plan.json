@@ -446,7 +446,7 @@
  },
  {
   "area": "Pages and content",
-  "task": "Publish 18 blog posts",
+  "task": "Publish 22 blog posts",
   "status": "done"
  },
  {
@@ -583,5 +583,20 @@
   "area": "Technical SEO",
   "task": "Confirm if the 2 website forms sent from Toronto on Dec 22 at 9:01 AM were real customers",
   "status": "client"
+ },
+ {
+  "area": "On-page SEO",
+  "task": "Create a keyword map with search volumes for all pages",
+  "status": "done"
+ },
+ {
+  "area": "On-page SEO",
+  "task": "Target competitor-gap keywords on Scarborough service pages",
+  "status": "done"
+ },
+ {
+  "area": "On-page SEO",
+  "task": "Add question keywords to blog posts",
+  "status": "done"
  }
 ]
